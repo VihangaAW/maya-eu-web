@@ -32,7 +32,7 @@ export default function PartnersPage() {
                 height={100}
                 className="h-auto w-full max-w-[200px] object-contain"
               />
-              <div className="mt-2 text-xs text-foreground/70 text-center">{p.name}</div>
+              <div className="mt-2 text-md text-foreground/70 text-center">{p.name}</div>
             </div>
           ))}
         </div>

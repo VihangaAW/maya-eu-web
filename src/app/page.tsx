@@ -2,8 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 
 const partners = [
-  { src: "/partners/partner-1.svg", alt: "University A logo", name: "University A" },
-  { src: "/partners/partner-2.svg", alt: "University B logo", name: "University B" },
+  { src: "/partners/rgu.jpg", alt: "University A logo", name: "Robert Gordon University" },
+  { src: "/partners/uoi.jpg", alt: "University B logo", name: "Panepistimio Ioanninon" },
   { src: "/partners/partner-3.svg", alt: "University C logo", name: "University C" },
   { src: "/partners/partner-4.svg", alt: "University D logo", name: "University D" },
   { src: "/partners/partner-5.svg", alt: "University E logo", name: "University E" },
@@ -13,18 +13,18 @@ const partners = [
 export default function Home() {
   return (
     <div className="font-sans">
-      {/* Hero */}
-      <section className="relative overflow-hidden">
+      {/* Background Image */}
+      <section className="relative overflow-hidden min-h-[70vh] md:min-h-[85vh]">
         <div className="absolute inset-0 -z-10">
           <div
             className="absolute inset-0 bg-center bg-cover"
-            style={{ backgroundImage: "url(/images/hero-placeholder.svg)" }}
+            style={{ backgroundImage: "url(/images/background-image-maya.png)" }}
           />
-          <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(7,10,18,0.55),rgba(7,10,18,0.55))]" />
+          <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(7,10,18,0.0),rgba(7,10,18,0.1))]" />
         </div>
-        <div className="container py-20 md:py-28">
+        <div className="container py-20 md:py-28 flex items-center">
           <div className="max-w-3xl">
-            <h1 className="text-3xl md:text-5xl font-semibold tracking-tight">
+            <h1 className="text-3xl md:text-5xl font-semibold tracking-tight text-white">
               MAYA: Empowering AYA cancer survivors’ cardiovascular health
             </h1>
             <p className="mt-4 text-base md:text-lg text-white/90">
@@ -147,7 +147,7 @@ export default function Home() {
           {partners.map((p) => (
             <div
               key={p.src}
-              className="flex flex-col items-center justify-center rounded-md border border-border bg-background p-4 shadow-sm hover:shadow transition"
+              className="flex flex-col items-center justify-center bg-background p-4 transition"
             >
               <Image
                 src={p.src}
@@ -156,7 +156,7 @@ export default function Home() {
                 height={100}
                 className="h-auto w-full max-w-[200px] object-contain"
               />
-              <div className="mt-2 text-xs text-foreground/70 text-center">{p.name}</div>
+              <div className="mt-2 text-md text-foreground/70 text-center">{p.name}</div>
             </div>
           ))}
         </div>
